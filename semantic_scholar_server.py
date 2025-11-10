@@ -122,7 +122,11 @@ async def get_semantic_scholar_citations_and_references(paper_id: str) -> Dict[s
     except Exception as e:
         return {"error": f"An error occurred while fetching citations and references: {str(e)}"}
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the Semantic Scholar MCP server."""
     logging.info("Starting Semantic Scholar MCP server")
     # Initialize and run the server
     mcp.run(transport='stdio')
+
+if __name__ == "__main__":
+    main()
